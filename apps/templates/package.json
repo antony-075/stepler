@@ -29,7 +29,7 @@
   "dependencies": {
     "@stepler/contracts": "workspace:*",
     "@stepler/ui": "workspace:*",
-    "lucide-react": "1.48.0",
+    "lucide-react": "1.88.0",
     "zod": "catalog:"
   },
   "devDependencies": {
@@ -41,7 +41,7 @@
     "@types/node": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@vitejs/plugin-react": "6.1.1",
+    "@vitejs/plugin-react": "6.3.1",
     "@vitest/browser-playwright": "catalog:",
     "eslint": "catalog:",
     "playwright": "catalog:",
@@ -50,7 +50,7 @@
     "storybook": "10.6.0",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
-    "vite": "8.3.1",
+    "vite": "8.4.1",
     "vitest": "catalog:"
   },
   "peerDependencies": {
